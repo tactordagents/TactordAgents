@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/tactordagents/Tactord/main/public/tactord.svg" width="72" alt="Tactord"></p>
+<p align="center"><img src="assets/banner.webp" alt="Tactord — Operations Agent Desk" width="100%"></p>
 <h1 align="center">TACTORD</h1>
 <p align="center">Order in Every Action.</p>
 <p align="center"><a href="https://tactord.com">Website</a> &nbsp;·&nbsp; <a href="https://x.com/TactordAgents">X</a> &nbsp;·&nbsp; <a href="https://github.com/tactordagents/spec">Specifications</a></p>
