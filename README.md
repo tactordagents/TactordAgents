@@ -17,7 +17,7 @@ Tactord is exploring resource coordination infrastructure for autonomous financi
 | [mcp](https://github.com/tactordagents/mcp) | Local MCP tools for agent hosts |
 | [spec](https://github.com/tactordagents/spec) | Allocation specification and design proposals |
 | [examples](https://github.com/tactordagents/examples) | Runnable SDK examples |
-| [contracts](https://github.com/tactordagents/contracts) | Planned smart-contract research |
+| [contracts](https://github.com/tactordagents/contracts) | Pure Solidity allocation reference (local testing) |
 
 ### Development status
 
