@@ -5,6 +5,15 @@
 
 ---
 
+## Token information
+
+| Field | Value |
+| --- | --- |
+| Ticker | **$TACTORD** |
+| Token contract address (project-supplied) | `0x1d0c2ed0b02d2e6660b3ca6dd5f983e98d2681f4` |
+
+The token identifier is separate from the CRE reference contracts. It does not imply deployment of the coordination engine or onchain settlement.
+
 ## Autonomous Resource Coordination Infrastructure
 
 Tactord is an open-source development project exploring how independent financial agents can coordinate their requests against a finite shared resource budget.
