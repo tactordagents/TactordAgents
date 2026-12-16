@@ -9,7 +9,7 @@
 
 | Field | Value |
 | --- | --- |
-| Ticker | **$TACTORD** |
+| Ticker | **$TAC** |
 
 ## Autonomous Resource Coordination Infrastructure
 
